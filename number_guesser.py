@@ -5,7 +5,10 @@ print("Guess the number between 0 and 10.")
 print("You have 3 attempts to guess the right number.")
 for attempt in range(3):
     guess = int(input("Enter your guessed number: "))
-    if guess == r:
+
+    if guess < 0 or guess > 10:
+         print("Choose the number between 0 and 10, you stupid MORON!")
+    elif guess == r:
         print(f"You guessed the right number! The number was {r}.")
         break
     elif guess < r:
@@ -13,12 +16,11 @@ for attempt in range(3):
     else:
         print("Your guess is high! Guess again.")
 
+
+
 if guess != r:
-
-    print(f"Sorry you are out of attempts. The correct number was {r}.")
-    print("Better luck next time!")    
-
-
+        print(f"Sorry you are out of attempts. The correct number was {r}.")
+        print("Best luck next time!!")
 
 
 
