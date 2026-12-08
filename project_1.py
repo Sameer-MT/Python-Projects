@@ -3,7 +3,7 @@ print("Welcome To My Computer Quiz!\n")
 playing = input("Do you want to play?\n")
 
 if playing.lower() != "yes":
-    quit()
+    quit("If you are not willing to play, then why did you even start the game?")
 
 print("Okay! Let's play :)")
 score = 0
